@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-gold-50: #fbf7ec;
+  --color-gold-100: #f5ebd3;
+  --color-gold-200: #ead4a8;
+  --color-gold-300: #decda5;
+  --color-gold-400: #cca55b;
+  --color-gold-500: #b88f3b; /* Primary Gold */
+  --color-gold-600: #9a722e;
+  
+  --color-dark-900: #1a1a1a;
+  --color-dark-800: #2d2d2d;
+}
+
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  .text-shadow-lg {
+    text-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-dark-900);
+  background-color: #fafafa;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
